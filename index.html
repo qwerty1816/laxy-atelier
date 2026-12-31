@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#11152b">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="랙시들을 위한 확장 프로그램. 유저노트 스튜디오, 서사컨트롤러, 포켓메모, LAXY RECORDS, 포켓OOC.">
+  <meta name="description" content="랙시들을 위한 확장 프로그램. 유저노트 스튜디오, 서사컨트롤러, 포켓메모, LAXY RECORDS, 포켓OOC, 포켓 리롤.">
   <title>LAXY ATELIER · 랙시 아뜰리에</title>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
@@ -180,6 +180,45 @@
             <p>서사컨트롤러 없이도 사용 가능하며 연동 여부는 나중에 설정에서 변경할 수 있어요. 브라우저 변경 전에는 저장한 내용을 백업해 주세요.</p>
           </div>
           <div class="actions"><a class="install" href="https://raw.githubusercontent.com/qwerty1816/-OOC/main/pocket-ooc.user.js">설치하기 <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <details class="project" name="projects" data-project="reroll">
+        <summary>
+          <span class="project-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c3a5e7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="4.7" cy="9.6" rx="2" ry="2.7" transform="rotate(-24 4.7 9.6)"/>
+              <ellipse cx="9.2" cy="5.8" rx="2" ry="2.7" transform="rotate(-10 9.2 5.8)"/>
+              <ellipse cx="14.8" cy="5.8" rx="2" ry="2.7" transform="rotate(10 14.8 5.8)"/>
+              <ellipse cx="19.3" cy="9.6" rx="2" ry="2.7" transform="rotate(24 19.3 9.6)"/>
+              <path d="M12 12.5 C9 12.5 8 15.8 5.8 17.5 C3.5 20.2 6.7 22.3 10 21.2 Q12 20.2 14 21.2 C17.3 22.3 20.5 20.2 18.2 17.5 C16 15.8 15 12.5 12 12.5Z"/>
+            </svg>
+          </span>
+          <span class="project-info">
+            <span class="project-name">포켓 리롤</span>
+            <span class="description">리롤 답변 비교 및 편집</span>
+          </span>
+          <span class="version" aria-label="배포 버전" aria-live="polite">버전 확인 중</span>
+          <span class="chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="project-body">
+          <div class="tabs" role="tablist" aria-label="포켓 리롤 안내">
+            <button type="button" role="tab" id="reroll-features-tab" aria-selected="true" aria-controls="reroll-features">주요 기능</button>
+            <button type="button" role="tab" id="reroll-guide-tab" aria-selected="false" aria-controls="reroll-guide" tabindex="-1">이용 안내</button>
+          </div>
+          <div id="reroll-features" class="tab-panel" role="tabpanel" aria-labelledby="reroll-features-tab" tabindex="0">
+            <ul>
+              <li>리롤 답변 비교 및 교체</li>
+              <li>원하는 문단 선택·편집·조합</li>
+              <li>채팅방별 답변 보관</li>
+              <li>수정 전 원본 백업 및 복구</li>
+              <li>다른 확프 없이 독립 사용</li>
+            </ul>
+          </div>
+          <div id="reroll-guide" class="tab-panel" role="tabpanel" aria-labelledby="reroll-guide-tab" tabindex="0" hidden>
+            <p>리롤한 답변의 답변 비교 버튼 옆 보라색 발바닥 아이콘을 눌러 주세요. 마음에 드는 답변을 고르거나 원하는 문단을 담아 편집할 수 있어요.</p>
+            <p>현재 답변에 적용하면 크랙 서버에 저장된 답변이 수정돼요. 원본은 먼저 백업되며, 수정 전 내용을 보관함에서 복구할 수 있어요. 보관함은 사용 중인 브라우저에 저장돼요.</p>
+          </div>
+          <div class="actions"><a class="install" href="https://raw.githubusercontent.com/qwerty1816/-reroll/main/pocket-reroll.user.js">설치하기 <span aria-hidden="true">↗</span></a></div>
         </div>
       </details>
     </section>
